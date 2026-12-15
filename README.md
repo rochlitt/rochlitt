@@ -1,5 +1,3 @@
-<h2 align="center">Lucas Rocha</h2>
-
 <p align="center">
   Desenvolvedor de Software · Web e Back-end<br>
   Aberto a estágio ou vaga júnior em TI · Uberlândia, MG
