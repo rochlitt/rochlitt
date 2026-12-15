@@ -1,6 +1,8 @@
+<h2 align="center">Lucas Rocha</h2>
+
 <p align="center">
   Desenvolvedor de Software · Web e Back-end<br>
-  Disponível para estágio ou vaga júnior em TI · Uberlândia, MG
+  Aberto a estágio ou vaga júnior em TI · Uberlândia, MG
 </p>
 
 <p align="center">
@@ -16,5 +18,5 @@
 🎓 Sistemas de Informação na Uniube · 🔐 Estudando cibersegurança e nuvem
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,nodejs,html,css,java,spring,azure,git,github,playwright&theme=dark" alt="Tecnologias" />
+  <img src="https://skillicons.dev/icons?i=js,nodejs,html,css,java,spring,azure,git,github&theme=dark" alt="Tecnologias" />
 </p>
