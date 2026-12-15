@@ -1,6 +1,6 @@
 <p align="center">
   Desenvolvedor de Software · Web e Back-end<br>
-  Aberto a estágio ou vaga júnior em TI · Uberlândia, MG
+  Disponível para estágio ou vaga júnior em TI · Uberlândia, MG
 </p>
 
 <p align="center">
