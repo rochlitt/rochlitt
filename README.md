@@ -16,7 +16,7 @@
 🎓 Sistemas de Informação na Uniube · 🔐 Estudando cibersegurança e nuvem
 
 <p align="center">
-  <a href="https://rochlitt.github.io/">
+  <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=js,nodejs,html,css,java,spring,azure,git,github&theme=dark" alt="Tecnologias" />
   </a>
 </p>
